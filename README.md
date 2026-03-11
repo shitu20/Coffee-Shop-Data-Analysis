@@ -1,2 +1,2 @@
 # Coffee-Shop-Data-Analysis
-Excel
+This is my Coffee Shop Sales Dashboard created in Excel to analyze the overall sales performance. It shows key metrics like total transactions, quantity sold, revenue, and profit. I added slicers for year, month, and city to make the dashboard interactive. The charts display monthly sales trends, revenue by city, and category-wise performance. This helps the business understand sales patterns and make better decisions.
